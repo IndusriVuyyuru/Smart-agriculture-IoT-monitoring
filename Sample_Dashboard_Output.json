@@ -1,0 +1,11 @@
+{
+    "device_id": "FarmMonitor001",
+    "timestamp": "2026-02-07T10:00:00",
+    "soil_moisture": 28,
+    "temperature": 32,
+    "ph_level": 6.8,
+    "dissolved_oxygen": 4.5,
+    "alerts": [
+        "Low Soil Moisture - Irrigation Activated"
+    ]
+}
